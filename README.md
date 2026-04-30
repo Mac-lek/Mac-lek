@@ -1,5 +1,3 @@
-<div align="center">
-  <img src="https://github.com/Mac-lek.png" width="120" style="border-radius: 50%" />
 
   # Olalekan
   ### Backend Developer · SeedFi · Lagos, Nigeria 🇳🇬
